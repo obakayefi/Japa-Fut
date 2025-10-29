@@ -1,0 +1,288 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="LobbyEmptyScreen" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: none;">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: center;">
+            <ui:VisualElement style="flex-grow: 1; align-items: center; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: center;">
+                <ui:Label text="The Stage Is Set&#10;&#10;" name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 36px; -unity-text-align: upper-center; margin-top: 5%;" />
+                <ui:Label text="Come test your reflexes on the biggest and baddest stage in the nation" name="Header" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 21px; -unity-text-align: upper-center;" />
+                <ui:Button text="Browse Houses" style="align-items: center; font-size: 24px; margin-top: 10px; background-image: url(&quot;project://database/Assets/Backgrounds/button-bg.png?fileID=2800000&amp;guid=702a9999859ffd1408a5b7c23b716dba&amp;type=3#button-bg&quot;); background-color: rgb(149, 144, 144); color: rgb(255, 255, 255); padding-right: 40px; padding-left: 40px; padding-bottom: 20px; padding-top: 20px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="BrowseHouseScreen" enabled="true" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: none; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(255, 255, 255);">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="VisualElement" style="flex-grow: initial; align-items: flex-start; justify-content: flex-start; margin-right: 0%; padding-right: 1%; padding-left: 1%;">
+            <ui:VisualElement style="flex-grow: 1; align-items: flex-start; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: flex-start; margin-bottom: 0%; margin-top: 4%;">
+                <ui:Label text="Explore houses" name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 45px; -unity-text-align: upper-center; margin-top: 0%; color: rgb(255, 255, 255); margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                <ui:Label text="Come test your reflexes on the biggest and baddest stage in the nation" name="Header" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 24px; -unity-text-align: upper-center; color: rgb(255, 255, 255); margin-top: 0; padding-left: 0; margin-left: 0;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="HouseList" style="flex-grow: 1; width: 100%; margin-top: 2%; height: 100%; flex-wrap: nowrap;">
+                <ui:VisualElement name="HouseRow" style="flex-grow: 1; flex-direction: row; justify-content: space-between; margin-bottom: 6%; margin-top: 6%;">
+                    <ui:VisualElement name="House" style="width: 80%; flex-direction: row; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 30px; padding-right: 20px; padding-bottom: 30px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 30px;">
+                        <ui:Label text="Enugu" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-left; color: rgb(255, 255, 255);" />
+                        <ui:Button text="Enter" style="background-color: rgb(26, 26, 26); color: rgb(255, 255, 255); padding-right: 40px; padding-left: 40px; padding-top: 25px; padding-bottom: 25px; font-size: 21px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="House" style="width: 80%; flex-direction: row; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 30px; padding-right: 20px; padding-bottom: 30px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;);">
+                        <ui:Label text="Abuja" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-left; color: rgb(255, 255, 255);" />
+                        <ui:Button text="Enter" style="background-color: rgb(26, 26, 26); color: rgb(255, 255, 255); padding-right: 40px; padding-left: 40px; padding-top: 25px; padding-bottom: 25px; font-size: 21px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="HouseRow" style="flex-grow: 1; flex-direction: row; justify-content: space-between; margin-bottom: 2%; margin-top: 2px;">
+                    <ui:VisualElement name="House" style="width: 80%; flex-direction: row; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 30px; padding-right: 20px; padding-bottom: 30px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 30px;">
+                        <ui:Label text="Benin" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-left; color: rgb(255, 255, 255);" />
+                        <ui:Button text="Enter" style="background-color: rgb(26, 26, 26); color: rgb(255, 255, 255); padding-right: 40px; padding-left: 40px; padding-top: 25px; padding-bottom: 25px; font-size: 21px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="House" style="width: 80%; flex-direction: row; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 30px; padding-right: 20px; padding-bottom: 30px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;);">
+                        <ui:Label text="Lagos" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-left; color: rgb(255, 255, 255);" />
+                        <ui:Button text="Enter" style="background-color: rgb(26, 26, 26); color: rgb(255, 255, 255); padding-right: 40px; padding-left: 40px; padding-top: 25px; padding-bottom: 25px; font-size: 21px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="RoomSelectionScreen" enabled="true" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: none; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(255, 255, 255);">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="VisualElement" style="flex-grow: 1; align-items: flex-start; justify-content: flex-start; margin-right: 0%; padding-right: 1%; padding-left: 1%;">
+            <ui:VisualElement name="VisualElement" style="flex-grow: 1; align-items: flex-start; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: flex-start; margin-bottom: 0%; margin-top: 4%; display: flex;">
+                <ui:Label text="Abuja " name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 45px; -unity-text-align: upper-center; margin-top: 0%; color: rgb(255, 255, 255); margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                <ui:Label text="Pick a room to play" name="Header" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 24px; -unity-text-align: upper-center; color: rgb(255, 255, 255); margin-top: 5%; padding-left: 0; margin-left: 0;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="RoomList" style="flex-grow: 1; width: 100%; margin-top: 0%; height: 100%; flex-wrap: nowrap; justify-content: space-around; align-self: auto; align-items: flex-start; flex-direction: row;">
+                <ui:VisualElement name="Room" style="width: 250px; flex-direction: column; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 10px; padding-right: 20px; padding-bottom: 10px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 0; -unity-text-align: middle-center; height: 300px;">
+                    <ui:Label text="500" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                    <ui:Button parse-escape-sequences="true" style="background-color: rgba(26, 26, 26, 0); color: rgb(255, 255, 255); padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; background-image: url(&quot;project://database/Assets/Backgrounds/door_icon%201.png?fileID=2800000&amp;guid=59d85b9f5991a2449b2d95c5f078ccd2&amp;type=3#door_icon 1&quot;); width: 40px; height: 16px; min-width: 124px; min-height: 16px; flex-grow: 1; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                    <ui:Label text="35D" name="Label" style="font-size: 18px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Room" style="width: 250px; flex-direction: column; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 10px; padding-right: 20px; padding-bottom: 10px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 0; -unity-text-align: middle-center; height: 300px;">
+                    <ui:Label text="2,000" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                    <ui:Button parse-escape-sequences="true" style="background-color: rgba(26, 26, 26, 0); color: rgb(255, 255, 255); padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; background-image: url(&quot;project://database/Assets/Backgrounds/door_icon%201.png?fileID=2800000&amp;guid=59d85b9f5991a2449b2d95c5f078ccd2&amp;type=3#door_icon 1&quot;); width: 40px; height: 16px; min-width: 124px; min-height: 16px; flex-grow: 1; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                    <ui:Label text="35D" name="Label" style="font-size: 18px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Room" style="width: 250px; flex-direction: column; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 10px; padding-right: 20px; padding-bottom: 10px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 0; -unity-text-align: middle-center; height: 300px;">
+                    <ui:Label text="5,000" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                    <ui:Button parse-escape-sequences="true" style="background-color: rgba(26, 26, 26, 0); color: rgb(255, 255, 255); padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; background-image: url(&quot;project://database/Assets/Backgrounds/door_icon%201.png?fileID=2800000&amp;guid=59d85b9f5991a2449b2d95c5f078ccd2&amp;type=3#door_icon 1&quot;); width: 40px; height: 16px; min-width: 124px; min-height: 16px; flex-grow: 1; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                    <ui:Label text="35D" name="Label" style="font-size: 18px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Room" style="width: 250px; flex-direction: column; background-color: rgba(255, 255, 255, 0); align-items: center; padding-top: 10px; padding-right: 20px; padding-bottom: 10px; padding-left: 20px; justify-content: space-between; align-self: center; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); margin-right: 0; -unity-text-align: middle-center; height: 300px;">
+                    <ui:Label text="10,000" name="Label" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                    <ui:Button parse-escape-sequences="true" style="background-color: rgba(26, 26, 26, 0); color: rgb(255, 255, 255); padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; background-image: url(&quot;project://database/Assets/Backgrounds/door_icon%201.png?fileID=2800000&amp;guid=59d85b9f5991a2449b2d95c5f078ccd2&amp;type=3#door_icon 1&quot;); width: 40px; height: 16px; min-width: 124px; min-height: 16px; flex-grow: 1; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                    <ui:Label text="35D" name="Label" style="font-size: 18px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 255, 255);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="RoomLoungeScreen" enabled="true" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: none; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(255, 255, 255); align-content: flex-start; align-self: stretch; padding-right: 2%; padding-left: 2%;">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;">
+            <ui:VisualElement name="Container" style="flex-grow: 1;">
+                <ui:VisualElement name="RoomTitle" style="flex-grow: 0; align-items: flex-start; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: flex-start; margin-bottom: 4%; margin-top: 4%; display: flex; flex-shrink: 1;">
+                    <ui:VisualElement name="TitleContainer" style="flex-grow: 1; align-items: flex-start;">
+                        <ui:Label text="Abuja " name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 45px; -unity-text-align: upper-center; margin-top: 0%; color: rgb(255, 255, 255); margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                        <ui:Label text="ROOM 15D" name="Header" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 32px; -unity-text-align: upper-center; color: rgb(255, 255, 255); margin-top: 5%; padding-left: 0; margin-left: 0;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Lounge" style="flex-grow: 1; height: 100%; max-height: 300px; flex-direction: row;">
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Gate Fee" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="5,000" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/bolt_ico.png?fileID=2800000&amp;guid=16aada45b550b2946b5f51ce3f4139af&amp;type=3#bolt_ico&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Turns" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="3" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/players_icon.png?fileID=2800000&amp;guid=948c6c16e6958bf4d9a717e321b88747&amp;type=3#players_icon&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: space-between;" />
+                        <ui:Label text="Players" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="527" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/trophy_icon.png?fileID=2800000&amp;guid=b6181a2d9a9b6a644a73db37d2d034ab&amp;type=3#trophy_icon&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Position" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="32" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="GameOverScreen" enabled="true" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: none; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(255, 255, 255); align-content: flex-start; align-self: stretch; padding-right: 2%; padding-left: 2%;">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;">
+            <ui:VisualElement name="Container" style="flex-grow: 1; margin-top: 5%;">
+                <ui:VisualElement name="RoomTitle" style="flex-grow: 0; align-items: center; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: flex-start; margin-bottom: 2%; margin-top: 2%; display: flex; flex-shrink: 1; overflow: visible;">
+                    <ui:VisualElement name="TitleContainer" style="flex-grow: 2; align-items: center; min-height: 100%; overflow: hidden; height: auto; -unity-text-align: upper-left; margin-top: 0%;">
+                        <ui:Label text="Game Over" name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 72px; -unity-text-align: upper-center; margin-top: 0%; color: rgb(255, 255, 255); margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                        <ui:Label text="Once your energy is refilled you can get back to the run" name="Header" style="-unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 32px; -unity-text-align: upper-center; color: rgb(255, 255, 255); margin-top: 0%; padding-left: 0; margin-left: 0; margin-right: 0; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Lounge" style="flex-grow: 1; height: 100%; max-height: 300px; flex-direction: row;">
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Last Run" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="624m" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/bolt_ico.png?fileID=2800000&amp;guid=16aada45b550b2946b5f51ce3f4139af&amp;type=3#bolt_ico&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Turns" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="2" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/players_icon.png?fileID=2800000&amp;guid=948c6c16e6958bf4d9a717e321b88747&amp;type=3#players_icon&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: space-between;" />
+                        <ui:Label text="Players" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="527" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Section" style="flex-grow: 1; width: 250px; height: 400px; background-image: url(&quot;project://database/Assets/Backgrounds/glassmorphic_two.png?fileID=2800000&amp;guid=3a1946d7fe9d8c04eb17e50a0a94399f&amp;type=3#glassmorphic_two&quot;); max-height: none; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; min-height: auto; max-width: 250%; margin-right: 35px;">
+                        <ui:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/trophy_icon.png?fileID=2800000&amp;guid=b6181a2d9a9b6a644a73db37d2d034ab&amp;type=3#trophy_icon&quot;); width: 92px; height: auto; align-items: flex-start; background-position-x: center; -unity-background-scale-mode: scale-to-fit; min-height: 20px; max-height: none; flex-direction: column-reverse; justify-content: flex-end;" />
+                        <ui:Label text="Position" style="color: rgb(218, 226, 249); font-size: 26px; -unity-font-style: bold;" />
+                        <ui:Label text="32" style="color: rgb(255, 255, 255); font-size: 60px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="LeaderboardScreen" enabled="true" style="flex-grow: 1; flex-direction: column; visibility: visible; overflow: visible; opacity: 1; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); display: flex; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(255, 255, 255); align-content: flex-start; align-self: stretch; padding-right: 2%; padding-left: 2%;">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 0; flex-direction: row; overflow: visible; align-self: auto; align-items: center; justify-content: space-between; padding-right: 20px; padding-left: 20px; padding-bottom: 20px; padding-top: 20px;">
+            <ui:Button text="350,600" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); width: 163px; background-color: rgba(185, 185, 185, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: lower-right; -unity-background-scale-mode: scale-to-fit; background-size: cover; overflow: visible; white-space: pre;" />
+            <ui:Label text="Williams" style="color: rgb(255, 255, 255); font-size: 18px;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;">
+            <ui:VisualElement name="Container" style="flex-grow: 1; min-width: 54px;">
+                <ui:VisualElement name="RoomTitle" style="flex-grow: 0; align-items: flex-start; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(211, 192, 192); border-right-color: rgb(211, 192, 192); border-top-color: rgb(211, 192, 192); border-bottom-color: rgb(211, 192, 192); justify-content: flex-start; margin-bottom: 4%; margin-top: 4%; display: flex; flex-shrink: 1;">
+                    <ui:VisualElement name="TitleContainer" style="flex-grow: 1; align-items: flex-start;">
+                        <ui:Label text="LEADERBOARD" name="Header" style="-unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Electronic%20Highway%20Sign.TTF?fileID=12800000&amp;guid=8a2b9e2a607dd2143b58c44bc32410b4&amp;type=3#Electronic Highway Sign&quot;); font-size: 45px; -unity-text-align: upper-center; margin-top: 0%; color: rgb(255, 255, 255); margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:ScrollView style="height: 600px;">
+                    <ui:VisualElement name="TopPlayers" style="flex-grow: 1; flex-direction: column; flex-wrap: nowrap; height: 600px;">
+                        <ui:VisualElement name="PlayerScore" style="flex-grow: 1; flex-direction: row; margin-bottom: 1%;">
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: 75px; margin-right: 1%;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: center; width: 54px;">
+                                    <ui:Label text="1" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-left: 30px;">
+                                    <ui:Label text="Kingsley E" name="Label" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 171, 0); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-right: 20px; padding-left: 20px;">
+                                    <ui:Label text="4,625m" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(23, 23, 23); margin-right: 2%; align-items: flex-end; width: auto; min-width: 54px; padding-right: 20px;">
+                                    <ui:Label text="14,200" style="font-size: 42px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="PlayerScore" style="flex-grow: 1; flex-direction: row; margin-bottom: 1%;">
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: 75px; margin-right: 1%;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: center; width: 54px;">
+                                    <ui:Label text="2" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-left: 30px;">
+                                    <ui:Label text="Kingsley E" name="Label" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 171, 0); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-right: 20px; padding-left: 20px;">
+                                    <ui:Label text="4,625m" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(23, 23, 23); margin-right: 2%; align-items: flex-end; width: auto; min-width: 54px; padding-right: 20px;">
+                                    <ui:Label text="14,200" style="font-size: 42px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="PlayerScore" style="flex-grow: 1; flex-direction: row; margin-bottom: 1%;">
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: 75px; margin-right: 1%;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: center; width: 54px;">
+                                    <ui:Label text="3" enable-rich-text="true" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-left: 30px;">
+                                    <ui:Label text="Kingsley E" name="Label" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 171, 0); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-right: 20px; padding-left: 20px;">
+                                    <ui:Label text="4,625m" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(23, 23, 23); margin-right: 2%; align-items: flex-end; width: auto; min-width: 54px; padding-right: 20px;">
+                                    <ui:Label text="14,200" style="font-size: 42px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="PlayerScore" style="flex-grow: 1; flex-direction: row; margin-bottom: 1%;">
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: 75px; margin-right: 1%;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: center; width: 54px;">
+                                    <ui:Label text="4" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-left: 30px;">
+                                    <ui:Label text="Kingsley E" name="Label" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 171, 0); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-right: 20px; padding-left: 20px;">
+                                    <ui:Label text="4,625m" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(23, 23, 23); margin-right: 2%; align-items: flex-end; width: auto; min-width: 54px; padding-right: 20px;">
+                                    <ui:Label text="14,200" style="font-size: 42px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="PlayerScore" style="flex-grow: 1; flex-direction: row; margin-bottom: 1%;">
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: 75px; margin-right: 1%;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: center; width: 54px;">
+                                    <ui:Label text="5&#10;" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 156, 41); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-left: 30px;">
+                                    <ui:Label text="Kingsley E" name="Label" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 171, 0); margin-right: 2%; align-items: flex-start; width: auto; min-width: 54px; padding-right: 20px; padding-left: 20px;">
+                                    <ui:Label text="4,625m" style="font-size: 42px; -unity-font-style: bold;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; max-width: none;">
+                                <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(23, 23, 23); margin-right: 2%; align-items: flex-end; width: auto; min-width: 54px; padding-right: 20px;">
+                                    <ui:Label text="14,200" style="font-size: 42px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

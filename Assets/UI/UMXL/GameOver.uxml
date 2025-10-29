@@ -1,0 +1,47 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/GameOver.uss?fileID=7433441132597879392&amp;guid=dd57d6ff3cd164946a5253889345297c&amp;type=3#GameOver" />
+    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;);">
+        <ui:VisualElement style="flex-grow: 1;">
+            <ui:Label text="Gameover&#10;" style="font-size: 54px; -unity-text-align: upper-center; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Oswald-Bold.ttf?fileID=12800000&amp;guid=c9f6d0e7bc8541498c9a4799ba184ede&amp;type=3#Oswald-Bold&quot;);" />
+            <ui:Label text="Once your energy is refilled you can get back to the run" style="font-size: 21px; -unity-text-align: upper-center; color: rgb(233, 233, 233);" />
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row; margin-bottom: 40px; justify-content: center; margin-top: 20px;">
+                <ui:VisualElement name="StatBox" class="stat-card" style="flex-grow: 1; margin-right: 20px; align-items: center;">
+                    <ui:VisualElement style="flex-grow: 0; min-width: 75px; min-height: 75px; max-width: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/foot_icon.png?fileID=2800000&amp;guid=c47b02ff31ced1c409f39ed46601a003&amp;type=3#foot_icon&quot;);" />
+                    <ui:Label text="Last Run&#10;" style="font-size: 14px;" />
+                    <ui:Label text="172m" name="lastRun" style="font-size: 28px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="StatBox" class="stat-card" style="flex-grow: 1; margin-right: 20px; align-items: center; display: none;">
+                    <ui:VisualElement style="flex-grow: 0; min-width: 75px; min-height: 75px; max-width: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/bolt_ico.png?fileID=2800000&amp;guid=16aada45b550b2946b5f51ce3f4139af&amp;type=3#bolt_ico&quot;);" />
+                    <ui:Label text="Turns&#10;" style="font-size: 14px;" />
+                    <ui:Label text="1" style="font-size: 28px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="StatBox" class="stat-card" style="flex-grow: 1; margin-right: 20px; align-items: center; display: none;">
+                    <ui:VisualElement style="flex-grow: 0; min-width: 75px; min-height: 75px; max-width: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/trophy_icon.png?fileID=2800000&amp;guid=b6181a2d9a9b6a644a73db37d2d034ab&amp;type=3#trophy_icon&quot;);" />
+                    <ui:Label text="Position&#10;" style="font-size: 14px;" />
+                    <ui:Label text="11" style="font-size: 28px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="StatBox" class="stat-card" style="flex-grow: 1; margin-right: 20px; align-items: center; display: none;">
+                    <ui:VisualElement style="flex-grow: 0; min-width: 75px; min-height: 75px; max-width: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/players_icon.png?fileID=2800000&amp;guid=948c6c16e6958bf4d9a717e321b88747&amp;type=3#players_icon&quot;);" />
+                    <ui:Label text="Players&#10;" style="font-size: 14px;" />
+                    <ui:Label text="931" emoji-fallback-support="false" style="font-size: 28px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="footer" style="flex-grow: 1; flex-direction: row; justify-content: center; align-items: center; padding-bottom: 0; min-height: 10%; max-height: 25%; margin-bottom: 5px;">
+                <ui:VisualElement name="buttonsContainer" class="buttons-container" style="flex-grow: 0; align-items: center;">
+                    <ui:VisualElement name="profileButton" style="flex-grow: 0; width: 75px; height: 75px; min-width: 75px; justify-content: flex-start; align-items: center;">
+                        <ui:Button style="width: 50px; height: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/leaderboard-icon-button.png?fileID=2800000&amp;guid=3a238cc47e058424793d6c9fc311035e&amp;type=3#leaderboard-icon-button&quot;); background-color: rgba(55, 55, 55, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                        <ui:Label text="LEADER BOARD&#10;" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: upper-center; -unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Oswald-Bold.ttf?fileID=12800000&amp;guid=c9f6d0e7bc8541498c9a4799ba184ede&amp;type=3#Oswald-Bold&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="playButton" style="flex-grow: 0; width: auto; height: auto; min-width: 75px; justify-content: flex-start; align-items: center; margin-left: 100px; margin-right: 100px;">
+                        <ui:Button name="restartButton" style="width: 100px; height: 100px; margin-right: 4px; background-image: url(&quot;project://database/Assets/Backgrounds/play-icon.png?fileID=2800000&amp;guid=f51731afa919acb4e866e6a0c23faf1b&amp;type=3#play-icon&quot;); background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                        <ui:Label text="RESTART" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: upper-center; -unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Oswald-Bold.ttf?fileID=12800000&amp;guid=c9f6d0e7bc8541498c9a4799ba184ede&amp;type=3#Oswald-Bold&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="settingsButton" style="flex-grow: 0; width: 75px; height: 75px; min-width: 75px; justify-content: flex-start; align-items: center;">
+                        <ui:Button style="width: 50px; height: 50px; background-image: url(&quot;project://database/Assets/Backgrounds/settings-icon-button.png?fileID=2800000&amp;guid=d62ea086110bbb045a45fad16b924456&amp;type=3#settings-icon-button&quot;); background-color: rgba(188, 188, 188, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                        <ui:Label text="SETTINGS" style="color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: upper-center; -unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Oswald-Bold.ttf?fileID=12800000&amp;guid=c9f6d0e7bc8541498c9a4799ba184ede&amp;type=3#Oswald-Bold&quot;);" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

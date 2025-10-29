@@ -1,0 +1,52 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;);">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; justify-content: space-between; padding-top: 10px;">
+            <ui:Button text="512,639" style="background-image: url(&quot;project://database/Assets/Backgrounds/balance-button.png?fileID=2800000&amp;guid=216f8a9b925e7fe4c96493ff3e763911&amp;type=3#balance-button&quot;); background-color: rgba(255, 255, 255, 0); width: 129px; height: 50px; -unity-text-outline-color: rgba(110, 110, 110, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: middle-right;" />
+            <ui:VisualElement style="flex-grow: 0; flex-direction: row; height: 100px;">
+                <ui:VisualElement name="payoutReminder" style="flex-grow: 0; background-color: rgb(0, 0, 0); width: auto; min-width: 20px; max-width: 200px; height: auto; padding-top: 10px; padding-right: 20px; padding-bottom: 10px; padding-left: 20px;">
+                    <ui:VisualElement style="flex-grow: 0;">
+                        <ui:Label text="Next Payout" style="color: rgb(133, 133, 133); -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement style="flex-grow: 0; flex-direction: row; align-self: flex-start; justify-content: space-between; align-items: center;">
+                        <ui:Label text="13:21" style="font-size: 28px; color: rgb(255, 255, 255);" />
+                        <ui:Label text="mins" style="font-size: 16px; color: rgb(204, 178, 69); -unity-text-align: middle-left;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-grow: 1;">
+                    <ui:Label text="Avatar&#10;" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; margin-right: 10px; margin-left: 10px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;">
+            <ui:Label text="Enugu&#10;" style="font-size: 32px; color: rgb(255, 255, 255); -unity-font-style: bold;" />
+            <ui:Label text="INDEPENDENCE LAYOUT" style="font-size: 21px; color: rgb(255, 255, 255);" />
+            <ui:VisualElement name="VisualElement" style="flex-grow: 0; flex-direction: row; margin-top: 20px; justify-content: space-between;">
+                <ui:VisualElement name="roomDetail" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Backgrounds/Blur.png?fileID=2800000&amp;guid=b2092a945de47154c867a9bcb1e349c3&amp;type=3#Blur&quot;); -unity-text-align: upper-center; width: 175px;">
+                    <ui:Label text="🪙" style="font-size: 32px;" />
+                    <ui:Label text="Gate fee" name="Label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label text="5,000" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 21px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="roomDetail" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Backgrounds/Blur.png?fileID=2800000&amp;guid=b2092a945de47154c867a9bcb1e349c3&amp;type=3#Blur&quot;); -unity-text-align: upper-center; width: 175px;">
+                    <ui:Label text="⚡" style="font-size: 32px;" />
+                    <ui:Label text="Energy" name="Label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label text="88%" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 21px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="roomDetail" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Backgrounds/Blur.png?fileID=2800000&amp;guid=b2092a945de47154c867a9bcb1e349c3&amp;type=3#Blur&quot;); -unity-text-align: upper-center; width: 175px;">
+                    <ui:Label text="🏆" style="font-size: 32px;" />
+                    <ui:Label text="Position" name="Label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label text="125th" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 21px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="roomDetail" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Backgrounds/Blur.png?fileID=2800000&amp;guid=b2092a945de47154c867a9bcb1e349c3&amp;type=3#Blur&quot;); -unity-text-align: upper-center; width: 175px;">
+                    <ui:Label text="👥" style="font-size: 32px;" />
+                    <ui:Label text="Players&#10;" name="Label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label text="458" name="Label" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 21px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: center;">
+            <ui:Button text="LEADERBOARD&#10;" style="background-image: url(&quot;project://database/Assets/Backgrounds/Blur-button-bg.png?fileID=2800000&amp;guid=27a5f574bbabe9847b615d2c304d7056&amp;type=3#Blur-button-bg&quot;); background-color: rgba(188, 188, 188, 0); color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+            <ui:Button text="PLAY" style="background-image: url(&quot;project://database/Assets/Backgrounds/Blur-button-bg.png?fileID=2800000&amp;guid=27a5f574bbabe9847b615d2c304d7056&amp;type=3#Blur-button-bg&quot;); background-color: rgba(188, 188, 188, 0); color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+            <ui:Button text="SETTINGS" style="background-image: url(&quot;project://database/Assets/Backgrounds/Blur-button-bg.png?fileID=2800000&amp;guid=27a5f574bbabe9847b615d2c304d7056&amp;type=3#Blur-button-bg&quot;); background-color: rgba(188, 188, 188, 0); color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;">
+        <ui:VisualElement name="titleSection" style="flex-grow: 1; color: rgb(255, 255, 255); font-size: 21px; max-height: 100px;">
+            <ui:Label name="room-header" text="Enugu Rooms" style="font-size: 32px; -unity-font-style: bold; color: rgb(255, 255, 255);" />
+            <ui:Label text="Pick a room to start playing&#10;" />
+        </ui:VisualElement>
+        <ui:ScrollView name="rooms-container" />
+        <ui:VisualElement style="flex-grow: 1; background-color: rgb(22, 14, 14); visibility: hidden;" />
+    </ui:VisualElement>
+</ui:UXML>

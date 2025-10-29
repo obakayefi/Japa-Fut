@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/UMXL/PlayerHUDStyles.uss?fileID=7433441132597879392&amp;guid=d72c808dc8fc038479b417ef65b9fe84&amp;type=3#PlayerHUDStyles" />
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgba(255, 255, 255, 0); padding-right: 20px; padding-left: 20px;">
+        <ui:VisualElement name="wallet" style="flex-grow: 1; overflow: hidden;">
+            <ui:Label text="Score" name="scoreLabel" triple-click-selects-line="false" style="-unity-font-definition: url(&quot;project://database/Assets/Samples/Solana%20SDK/1.2.9/Sample%20Wallet/Solana%20Wallet/Textures/Fonts/MouseMemoirs-Regular.ttf?fileID=12800000&amp;guid=892eeaee9ddf4004890484bdd415a52c&amp;type=3#MouseMemoirs-Regular&quot;); font-size: 21px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement class="action-buttons-container" style="flex-grow: 1; opacity: 0.65;">
+        <ui:Button text="&#10;" name="dashButton" class="action-btn" style="background-image: url(&quot;project://database/Assets/Backgrounds/dash_icon.png?fileID=2800000&amp;guid=7fccb5d57784e494a901be6442bdede6&amp;type=3#dash_icon&quot;); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; display: flex;" />
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row;">
+            <ui:Button name="slideButton" class="action-btn" style="background-image: url(&quot;project://database/Assets/Backgrounds/slide_icon.png?fileID=2800000&amp;guid=e64721b6d8d3d03468df74f0dd051b19&amp;type=3#slide_icon&quot;); margin-left: 20px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-background-scale-mode: stretch-to-fill; -unity-slice-type: sliced;" />
+            <ui:Button text="&#10;" name="jumpButton" class="action-btn" style="background-image: url(&quot;project://database/Assets/Backgrounds/jump_icon.png?fileID=2800000&amp;guid=8c5da3ec46016a54e840d136d27859dc&amp;type=3#jump_icon&quot;); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; margin-right: 20px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

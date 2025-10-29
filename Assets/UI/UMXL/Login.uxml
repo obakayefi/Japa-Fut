@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/UMXL/Login.uss?fileID=7433441132597879392&amp;guid=2595c839229781c4baba1d15190b486e&amp;type=3#Login" />
+    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); justify-content: flex-end; align-items: center;">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 1; width: 45%; justify-content: center; display: flex;">
+            <ui:Label text="Login" class="custom-label" style="color: rgb(255, 255, 255); font-size: 40px;" />
+            <ui:Label text="Use your wallet address or email to login based on your location" style="color: rgb(255, 255, 255); -unity-font-style: normal; font-size: 16px;" />
+            <ui:TextField label="Email" placeholder-text="marshall@example.com" password="false" hide-placeholder-on-focus="false" name="emailInput" enabled="true" style="flex-direction: column; margin-top: 50px; display: flex; opacity: 1; color: rgb(207, 207, 207);" />
+            <ui:Button text="Sign In " name="loginButton" tooltip="Login Now" enabled="true" focusable="true" selectable="true" parse-escape-sequences="true" data-source="project://database/Assets/UI/UMXL/RoomSelection.uxml?fileID=1068529831357515114&amp;guid=a21f37d28066dd040b4f6fb52201afc0&amp;type=3#inlineStyle" style="background-color: rgb(255, 140, 0); text-overflow: clip; display: flex; opacity: 1;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

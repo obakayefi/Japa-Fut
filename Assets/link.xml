@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="BouncyCastle.Cryptography">
+    <preserve all="true" />
+  </assembly>
+</linker>

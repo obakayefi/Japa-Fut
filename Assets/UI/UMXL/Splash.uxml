@@ -1,0 +1,3 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/Splash%20Background.png?fileID=2800000&amp;guid=08a56febcb1bc2042921422c630a669c&amp;type=3#Splash Background&quot;); min-width: 1980px; min-height: 1080px;" />
+</ui:UXML>

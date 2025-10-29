@@ -1,0 +1,107 @@
+# =============== #
+# Unity Generated #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# =================== #
+# Visual Studio / JetBrains #
+# =================== #
+
+.vs/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.suo
+
+# =================== #
+# OS Generated Files  #
+# =================== #
+
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# =================== #
+# Package Cache / Dependencies #
+# =================== #
+
+Packages/com.unity.package-manager-ui/
+Packages/com.unity.test-framework/
+Packages/com.unity.collab-proxy/
+*.unitypackage
+
+# =================== #
+# Build Artifacts     #
+# =================== #
+
+*.apk
+*.aab
+*.xcodeproj/
+*.xcworkspace/
+*.app/
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.mp4
+*.mov
+
+# =================== #
+# Crash / Reports     #
+# =================== #
+
+sysinfo.txt
+*.stacktrace
+*.log
+
+# =================== #
+# Auto-generated files by OS or editors #
+# =================== #
+
+*.swp
+*.tmp
+*.bak
+*.old
+*.orig
+
+# =================== #
+# Rider / VSCode cache #
+# =================== #
+
+.idea/
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# =================== #
+# Addressables        #
+# =================== #
+
+/ServerData/
+AddressablesBuildTEP.json
+
+# =================== #
+# Unity Cloud Build   #
+# =================== #
+
+/unitycloudbuild.manifest.json

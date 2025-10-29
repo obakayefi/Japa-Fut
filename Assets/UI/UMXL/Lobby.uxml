@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;); width: 100%; justify-content: center; align-items: center;">
+        <ui:VisualElement style="flex-grow: 1; background-size: 100% 100%; width: 50%; align-items: center; justify-content: center;">
+            <ui:Label text="No Houses Currently" parse-escape-sequences="true" style="font-size: 36px; -unity-font-style: bold; -unity-text-align: upper-center; color: rgb(255, 255, 255);" />
+            <ui:Label text="Enter a house and pick a room to start competing" name="Label" style="-unity-text-align: upper-center; font-size: 21px; color: rgb(226, 226, 226);" />
+            <ui:Button name="browse-houses" text="Browse Houses" style="font-size: 21px; background-image: url(&quot;project://database/Assets/Backgrounds/button-bg.png?fileID=2800000&amp;guid=702a9999859ffd1408a5b7c23b716dba&amp;type=3#button-bg&quot;); color: rgb(255, 255, 255); -unity-font-style: normal; width: 270px; height: 71px; background-color: rgba(140, 140, 140, 0);" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

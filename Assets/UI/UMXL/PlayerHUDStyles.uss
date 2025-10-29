@@ -1,0 +1,17 @@
+VisualElement {
+}
+
+.btn {
+}
+
+.action-btn {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(56, 56, 56, 0);
+    opacity: 0.78;
+}
+
+.action-buttons-container {
+    flex-direction: row;
+    justify-content: space-between;
+}

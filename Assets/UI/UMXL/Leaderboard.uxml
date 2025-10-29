@@ -1,0 +1,111 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/GameOver.uss?fileID=7433441132597879392&amp;guid=dd57d6ff3cd164946a5253889345297c&amp;type=3#GameOver" />
+    <Style src="project://database/Assets/Leaderboard.uss?fileID=7433441132597879392&amp;guid=14fea987bb6f3e742865295be5d1010f&amp;type=3#Leaderboard" />
+    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Backgrounds/game-bg.png?fileID=2800000&amp;guid=9a6227aae0feca94cba948d609db03e6&amp;type=3#game-bg&quot;);">
+        <ui:VisualElement style="flex-grow: 0; min-height: 100px; max-height: 200px; height: 100px; justify-content: center;">
+            <ui:Label text="Navbar&#10;" style="font-size: 35px; -unity-text-align: upper-center; color: rgb(255, 255, 255); -unity-font-style: bold;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; padding-left: 10px;">
+            <ui:Label text="Leaderboard" style="font-size: 32px; -unity-text-align: upper-left; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/TextMesh%20Pro/Examples%20&amp;%20Extras/Fonts/Oswald-Bold.ttf?fileID=12800000&amp;guid=c9f6d0e7bc8541498c9a4799ba184ede&amp;type=3#Oswald-Bold&quot;); align-items: flex-start;" />
+            <ui:ScrollView style="width: 85%;">
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px; margin-top: 15px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px; margin-top: 15px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px; margin-top: 15px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px; margin-top: 15px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="leaderboardEntry" style="flex-grow: 1; flex-direction: row; height: 75px; justify-content: space-between; max-height: 75px; min-height: 75px; margin-top: 15px;">
+                    <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); justify-content: center; width: 100px;">
+                        <ui:Label text="1" style="color: rgb(26, 26, 26); -unity-font-style: bold; font-size: 28px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 156, 41, 0.91); padding-right: 15px; padding-left: 15px; justify-content: center; width: 250px;">
+                        <ui:Label text="Kinglsey A&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px; -unity-text-align: upper-center;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(255, 171, 0, 0.91); justify-content: space-between; flex-direction: row; align-items: center; width: 200px; padding-right: 10px; padding-left: 10px;">
+                        <ui:Label text="4,694m&#10;" style="color: rgb(38, 38, 38); -unity-font-style: bold; font-size: 18px;" />
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/race-flag-icon.png?fileID=2800000&amp;guid=0ab22b0aa5f2eb34f9402628f71e6535&amp;type=3#race-flag-icon&quot;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="leaderboard-entry-name" style="flex-grow: 0; background-color: rgba(132, 180, 68, 0.91); flex-direction: row; align-items: center; width: 200px; justify-content: space-between; padding-right: 10px; padding-left: 10px;">
+                        <ui:VisualElement style="flex-grow: 0; width: 40px; height: 40px; background-image: url(&quot;project://database/Assets/Backgrounds/jap_currency.png?fileID=2800000&amp;guid=f35c1cc7c7ab50946b3acb8d37b1019c&amp;type=3#jap_currency&quot;);" />
+                        <ui:Label text="14,000&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 18px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement style="flex-grow: 1; width: 85%;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

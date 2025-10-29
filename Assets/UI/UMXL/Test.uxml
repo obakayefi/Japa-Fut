@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:TextField name="emailInput" label="Email:" />
+    <ui:Button name="loginButton" text="Login" />
+</ui:UXML>
