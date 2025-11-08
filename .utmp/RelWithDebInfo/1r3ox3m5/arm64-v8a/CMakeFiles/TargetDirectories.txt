@@ -1,0 +1,5 @@
+C:/Users/zod/Japa-Fut/.utmp/RelWithDebInfo/1r3ox3m5/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/zod/Japa-Fut/.utmp/RelWithDebInfo/1r3ox3m5/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/zod/Japa-Fut/.utmp/RelWithDebInfo/1r3ox3m5/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/zod/Japa-Fut/.utmp/RelWithDebInfo/1r3ox3m5/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/zod/Japa-Fut/.utmp/RelWithDebInfo/1r3ox3m5/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
